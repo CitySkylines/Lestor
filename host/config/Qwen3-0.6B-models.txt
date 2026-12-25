@@ -1,0 +1,5 @@
+Qwen/Qwen3-0.6B-Base
+Qwen/Qwen3-0.6B
+Qwen/Qwen3-0.6B-MLX-bf16
+Qwen/Qwen3-Embedding-0.6B
+Qwen/Qwen3-Reranker-0.6B
